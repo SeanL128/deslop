@@ -1,0 +1,12 @@
+{
+  "name": "deslop",
+  "description": "Removes Claude-isms — the stock phrases, verbal tics, and behavioral reflexes of AI-generated prose. Shush governs quantity; deslop governs voice.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Sean Lindsay",
+    "url": "https://seanlindsay.xyz"
+  },
+  "homepage": "https://seanlindsay.xyz/deslop",
+  "license": "MIT",
+  "keywords": ["voice", "prose", "claude-isms", "slop", "style"]
+}

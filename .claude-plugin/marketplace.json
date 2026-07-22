@@ -1,0 +1,14 @@
+{
+  "name": "deslop",
+  "owner": {
+    "name": "Sean Lindsay",
+    "url": "https://seanlindsay.xyz"
+  },
+  "plugins": [
+    {
+      "name": "deslop",
+      "source": "./",
+      "description": "Removes Claude-isms — the stock phrases, verbal tics, and behavioral reflexes of AI-generated prose."
+    }
+  ]
+}
