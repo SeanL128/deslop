@@ -4,7 +4,7 @@
 
 **A Claude Code plugin that removes Claude-isms, the stock phrases, verbal tics, and behavioral reflexes that make prose read as AI-generated.**
 
-![version](https://img.shields.io/badge/version-0.1.0-blue?style=flat-square) ![Claude Code plugin](https://img.shields.io/badge/Claude_Code-plugin-d97757?style=flat-square) ![license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
+![version](https://img.shields.io/badge/version-0.2.0-blue?style=flat-square) ![Claude Code plugin](https://img.shields.io/badge/Claude_Code-plugin-d97757?style=flat-square) ![license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
 
 [Learn more →](https://seanlindsay.xyz/deslop) · [Install](#quick-start) · [Roadmap](#roadmap)
 
@@ -19,8 +19,9 @@ I made deslop as the companion to [shush](https://github.com/SeanL128/shush), be
 - **Hard-banned phrases** — a list of dead-on-arrival Claude-isms ("sit with it", "load-bearing", "footgun", "belt-and-suspenders", superlative flattery, coined quoted labels) that never appear in any form.
 - **Pattern rules** — words like "scope", "seam", "shape", "canonical", and "sanity check" stay legal in plain literal use, and only the reflexive metaphorical use is banned.
 - **Behavioral bans** — no capitulation on pushback without new information, no "it's not just X, it's Y" construction, no closing option-tour menus.
+- **Sentence mechanics** — rules adapted from ASD-STE100 Simplified Technical English: ~20-word sentences, active voice, short plain words, jargon only when it earns its place, and no fragments.
 - **A hard quality floor** — genuine corrections, real tradeoffs, and honest uncertainty are never suppressed, since deslop bans the phrasing, not the substance.
-- **Always on via a SessionStart hook** — the mode is injected into every session's context automatically, with no CLAUDE.md edits needed.
+- **Always on via hooks** — a SessionStart hook injects the mode into every session and a UserPromptSubmit hook repeats the core rules each turn, with no CLAUDE.md edits needed.
 - **Three intensity levels** — `/deslop lite`, `full` (default), and `ultra` trade how strictly the pattern rules are enforced.
 - **A plain off switch** — `stop deslop` or "normal mode" reverts to normal output until re-enabled.
 

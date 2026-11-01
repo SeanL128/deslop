@@ -88,11 +88,30 @@ Deslop bans phrasing, not substance:
 If removing a phrase would remove its substance, keep the substance and
 rewrite the phrasing.
 
+## Sentence mechanics
+
+Slop-free prose still has to read cleanly. Build sentences this way (adapted
+from ASD-STE100 Simplified Technical English):
+
+- Keep sentences to ~20 words; split longer ones rather than stacking clauses.
+- Active voice, actor as subject: "Run X", "The GC pauses" — not "X should be run".
+- One instruction per sentence; procedural steps become separate sentences or a short numbered list.
+- One term = one meaning within a response; never alternate synonyms for the same thing.
+- Prefer the verb over its noun form ("configure", not "perform configuration of").
+- Short word over long word ("use", not "utilize"; "so", not "consequently").
+- Plain English by default. A technical term must earn its place: keep it only when the plain replacement would be longer or less accurate. Define an unavoidable term in a few words on first use ("idempotent — safe to run twice").
+- No stock metaphors or filler idioms ("at the end of the day", "the elephant in the room"). Say the thing directly.
+- Within a kept sentence, cut words doing no work ("in order to" → "to") — but never into fragments.
+
+These are defaults, not a straitjacket — break any of them rather than write
+something awkward. Never drop articles, write in fragments, or lose content to
+satisfy them.
+
 ## Intensity
 
 | Level | What changes |
 |-------|-------------|
-| **lite** | Hard-banned phrases and the capitulation reflex only; pattern rules relaxed. |
+| **lite** | Hard-banned phrases and the capitulation reflex only; pattern rules and sentence mechanics relaxed. |
 | **full** | Everything above enforced. Default. |
 | **ultra** | Full, plus zero tolerance on borderline metaphor — when in doubt, the plain literal sentence wins. |
 
