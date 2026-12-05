@@ -4,9 +4,9 @@
   "version": "0.2.0",
   "author": {
     "name": "Sean Lindsay",
-    "url": "https://seanlindsay.xyz"
+    "url": "https://seanlindsay.dev"
   },
-  "homepage": "https://seanlindsay.xyz/deslop",
+  "homepage": "https://seanlindsay.dev/deslop",
   "license": "MIT",
   "keywords": ["voice", "prose", "claude-isms", "slop", "style"]
 }
