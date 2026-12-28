@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="docs/banner.svg" alt="deslop" width="440" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.svg">
+  <img src="docs/banner-light.svg" alt="deslop" width="440" />
+</picture>
 
 **A Claude Code plugin that removes Claude-isms, the stock phrases, verbal tics, and behavioral reflexes that make prose read as AI-generated.**
 
